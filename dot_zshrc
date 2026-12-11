@@ -167,7 +167,9 @@ alias t='tmux'
 alias zo='eval "$($SCRIPTS/0-cd)"'
 alias e='exit'
 
-alias syu='sudo pacman -Syu'
+if command -v pacman >/dev/null 2>&1; then
+  alias syu='sudo pacman -Syu'
+fi
 
 # Git
 

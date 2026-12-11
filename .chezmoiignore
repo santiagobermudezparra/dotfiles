@@ -1,0 +1,10 @@
+README.md
+CLAUDE.md
+AUDIT-REPORT.md
+setup
+scripts
+.planning
+{{ if and (eq .chezmoi.os "linux") (eq (index .chezmoi.osRelease "id") "fedora") -}}
+.config/hypr
+.config/waybar
+{{ end -}}
