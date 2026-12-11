@@ -2,7 +2,7 @@
 size = 17
 
 [font.normal]
-family = "Berkeley Mono"
+family = "{{ if eq .chezmoi.os "linux" }}Adwaita Mono{{ else }}Berkeley Mono{{ end }}"
 
 [window]
 decorations = "none"
